@@ -36,6 +36,34 @@
 
 window.CHALLENGES = [
   {
+    id: "2026-11-29",
+    date: "2026-11-29",
+    title: "„Mit alles?“",
+    subtitle: "Order a Döner like a local",
+    cover: "assets/covers/2026-11-29.jpg",
+    reel: "https://www.instagram.com/deutschin100/",  // replace with reel link after posting
+    questions: [
+      { type: "choose", prompt: "The Dönermann asks „Mit alles?“ – you want everything. You say:",
+        options: ["„Ja, mit alles!“", "„Nur bar.“", "„Ich bin scharf.“"],
+        answer: "„Ja, mit alles!“",
+        tip: "Correct German is „mit allem“ – but everybody at the Döner shop says „mit alles“." },
+      { type: "choose", prompt: "„Ich bin scharf“ actually means…",
+        options: ["I'm hot (the flirty kind)", "I like it spicy", "I'm hungry"],
+        answer: "I'm hot (the flirty kind)" },
+      { type: "choose", prompt: "„Hier essen oder mitnehmen?“ – you want to take it away. You say:",
+        options: ["„Zum Mitnehmen, bitte.“", "„Hier, bitte.“", "„Ohne Zwiebeln, bitte.“"],
+        answer: "„Zum Mitnehmen, bitte.“",
+        tip: "Remember: at the Döner shop, always bring cash – many say „Nur bar“." },
+      { type: "gap", prompt: "„Sonst noch was?“ – you're done:",
+        sentence: "Nein, danke. Das ___.",
+        options: ["war's", "bar", "alles"],
+        answer: "war's" },
+      { type: "build", prompt: "Order: A Döner to take away, please.",
+        answer: "Einen Döner zum Mitnehmen, bitte.",
+        extra: ["Ich", "bin"] }
+    ]
+  },
+  {
     id: "2026-11-28",
     date: "2026-11-28",
     title: "„Genau!“",
