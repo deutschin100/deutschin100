@@ -36,6 +36,34 @@
 
 window.CHALLENGES = [
   {
+    id: "2026-11-28",
+    date: "2026-11-28",
+    title: "„Genau!“",
+    subtitle: "8 ways to say \"exactly\"",
+    cover: "assets/covers/2026-11-28.jpg",
+    reel: "https://www.instagram.com/deutschin100/",  // replace with reel link after posting
+    questions: [
+      { type: "choose", prompt: "The clerk says „Sie sind also umgezogen?“ – that's right. You confirm:",
+        options: ["„Genau.“", "„Ich bin richtig.“", "„Danke schön.“"],
+        answer: "„Genau.“",
+        tip: "„Ja“ answers a question. „Genau“ confirms what someone just said." },
+      { type: "choose", prompt: "„Ich bin richtig“ actually means…",
+        options: ["I'm the right person", "I'm right", "That's true"],
+        answer: "I'm the right person",
+        tip: "Never say „Ich bin richtig“ – say „Ich habe recht“ or „Du hast recht“." },
+      { type: "choose", prompt: "Which one is the strongest yes?",
+        options: ["„Hundertprozentig!“", "„Stimmt.“", "„Richtig.“"],
+        answer: "„Hundertprozentig!“" },
+      { type: "gap", prompt: "Agree politely with your boss:",
+        sentence: "Da ___ Sie recht.",
+        options: ["haben", "hast", "sind"],
+        answer: "haben" },
+      { type: "build", prompt: "Your friend makes a good point. Build: You're right!",
+        answer: "Da hast du recht.",
+        extra: ["bin", "richtig"] }
+    ]
+  },
+  {
     id: "2026-11-27",
     date: "2026-11-27",
     title: "Mit Karte, bitte!",
