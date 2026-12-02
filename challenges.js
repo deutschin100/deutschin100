@@ -35,6 +35,63 @@
 */
 
 window.CHALLENGES = [
+    {
+    id: "2026-12-04",
+    date: "2026-12-04",
+    title: "„Na?“",
+    subtitle: "8 ways to answer",
+    cover: "assets/covers/2026-12-04.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "A colleague walks past and says „Na?“. It means…",
+        options: ["Hey, how's it going?", "No?", "Goodbye!"],
+        answer: "Hey, how's it going?" },
+      { type: "choose", prompt: "„Na?“ – you're doing fine. The safe answer:",
+        options: ["„Gut, und selbst?“", "„Gute Nacht!“", "„Nein, danke.“"],
+        answer: "„Gut, und selbst?“",
+        tip: "„Na?“ wants a short answer – two words, not your life story." },
+      { type: "choose", prompt: "„Muss ja.“ means…",
+        options: ["I'll survive.", "I must go.", "Yes, please."],
+        answer: "I'll survive.",
+        tip: "It's not negative – it's just German." },
+      { type: "gap", prompt: "„Na?“ – not great, not terrible:",
+        sentence: "Geht ___.",
+        options: ["so", "gut", "ja"],
+        answer: "so" },
+      { type: "build", prompt: "Answer „Na?“: Good, and you?",
+        answer: "Gut, und selbst?",
+        extra: ["Muss", "nicht"],
+        tip: "„Na?“ is casual – friends, colleagues, neighbours. Not your boss's boss." }
+    ]
+  },
+  {
+    id: "2026-12-03",
+    date: "2026-12-03",
+    title: "„Schönen Feierabend!“",
+    subtitle: "8 ways to say bye",
+    cover: "assets/covers/2026-12-03.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "Your colleague says „Schönen Feierabend!“ You reply:",
+        options: ["„Danke, dir auch!“", "„Gute Nacht!“", "„Guten Morgen!“"],
+        answer: "„Danke, dir auch!“",
+        tip: "Don't say „Gute Nacht“ when you leave at 5 – that's for bedtime." },
+      { type: "choose", prompt: "„Bis morgen!“ means…",
+        options: ["See you tomorrow!", "See you later!", "Take care!"],
+        answer: "See you tomorrow!" },
+      { type: "choose", prompt: "Which one is formal – for shops, offices and the doctor?",
+        options: ["„Auf Wiedersehen!“", "„Ciao!“", "„Mach's gut!“"],
+        answer: "„Auf Wiedersehen!“" },
+      { type: "gap", prompt: "It's Friday. You say to your team:",
+        sentence: "Schönes ___!",
+        options: ["Wochenende", "Feierabend", "morgen"],
+        answer: "Wochenende" },
+      { type: "build", prompt: "Leaving work: Have a nice evening, see you tomorrow!",
+        answer: "Schönen Feierabend, bis morgen!",
+        extra: ["Gute", "Nacht"],
+        tip: "bis + a time = see you then: bis morgen, bis Montag, bis gleich." }
+    ]
+  },
   {
     id: "2026-12-02",
     date: "2026-12-02",
