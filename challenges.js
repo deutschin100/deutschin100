@@ -36,6 +36,62 @@
 
 window.CHALLENGES = [
     {
+    id: "2026-12-06",
+    date: "2026-12-06",
+    title: "„Halb drei“",
+    subtitle: "The German clock",
+    cover: "assets/covers/2026-12-06.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "„Halb drei“ is…",
+        options: ["2:30", "3:30", "3:15"],
+        answer: "2:30",
+        tip: "„halb“ always points to the next hour: halb drei = half way to three." },
+      { type: "choose", prompt: "3:15 in German:",
+        options: ["„Viertel nach drei“", "„Viertel vor drei“", "„Halb vier“"],
+        answer: "„Viertel nach drei“" },
+      { type: "choose", prompt: "„Fünf vor halb vier“ is…",
+        options: ["3:25", "3:35", "4:25"],
+        answer: "3:25" },
+      { type: "gap", prompt: "It's 3:45:",
+        sentence: "___ vor vier.",
+        options: ["Viertel", "Halb", "Zehn"],
+        answer: "Viertel" },
+      { type: "build", prompt: "Ask your friend: Shall we meet at 2:30?",
+        answer: "Treffen wir uns um halb drei?",
+        extra: ["vier", "nach"],
+        tip: "For trains and appointments, Germans use the 24-hour clock: fünfzehn Uhr dreißig – always safe." }
+    ]
+  },
+  {
+    id: "2026-12-05",
+    date: "2026-12-05",
+    title: "„Hat's geschmeckt?“",
+    subtitle: "8 ways to answer the waiter",
+    cover: "assets/covers/2026-12-05.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "The waiter asks „Hat's geschmeckt?“ – you're full. You say:",
+        options: ["„Ja, ich bin satt!“", "„Ja, ich bin voll!“", "„Ja, ich bin kalt!“"],
+        answer: "„Ja, ich bin satt!“",
+        tip: "Full is satt, not voll – „Ich bin voll“ means „I'm drunk“." },
+      { type: "choose", prompt: "Which one means \"Compliments to the chef!\"?",
+        options: ["„Kompliment an die Küche!“", "„Perfekt gewürzt!“", "„Ganz okay.“"],
+        answer: "„Kompliment an die Küche!“" },
+      { type: "choose", prompt: "„Etwas zu salzig.“ means…",
+        options: ["A bit too salty.", "A bit too sweet.", "Perfectly seasoned."],
+        answer: "A bit too salty." },
+      { type: "gap", prompt: "Complain politely – the food was cold:",
+        sentence: "___ war es kalt.",
+        options: ["Leider", "Lecker", "Danke"],
+        answer: "Leider",
+        tip: "Germans really want to know – if something was wrong, say it kindly with „leider“." },
+      { type: "build", prompt: "Tell the waiter: That was amazing!",
+        answer: "Das war der Hammer!",
+        extra: ["satt", "Küche"] }
+    ]
+  },
+    {
     id: "2026-12-04",
     date: "2026-12-04",
     title: "„Na?“",
