@@ -36,6 +36,76 @@
 
 window.CHALLENGES = [
     {
+    id: "2026-12-09",
+    date: "2026-12-09",
+    title: "„Gut zu wissen!“",
+    subtitle: "8 tiny phrases to sound fluent",
+    cover: "assets/covers/2026-12-09.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "You meet someone for the first time. You say:",
+        options: ["„Freut mich!“", "„Krass!“", "„Passt!“"], answer: "„Freut mich!“" },
+      { type: "choose", prompt: "A friend says „danke“. You answer:",
+        options: ["„Kein Ding!“", "„Echt jetzt?“", "„Ach so!“"], answer: "„Kein Ding!“" },
+      { type: "choose", prompt: "You meet your new boss. The formal version is:",
+        options: ["„Freut mich, Sie kennenzulernen.“", "„Freut mich, dich kennenzulernen.“", "„Kein Ding!“"],
+        answer: "„Freut mich, Sie kennenzulernen.“",
+        tip: "With your boss or new people, make it formal: Sie." },
+      { type: "gap", prompt: "„Friday at 8?“ – you like the plan:",
+        sentence: "Klingt ___!", options: ["gut", "krass", "so"], answer: "gut" },
+      { type: "build", prompt: "Build: „Good to know!“",
+        answer: "Gut zu wissen!", extra: ["Ach", "so"],
+        tip: "These phrases are tiny, but they show you're really listening." }
+    ]
+  },
+  {
+    id: "2026-12-08",
+    date: "2026-12-08",
+    title: "„Wie bitte?“",
+    subtitle: "8 ways to say you didn't get it",
+    cover: "assets/covers/2026-12-08.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "You didn't understand. What is always safe to say?",
+        options: ["„Wie bitte?“", "„Was?“", "„Ja!“"], answer: "„Wie bitte?“",
+        tip: "Just „Was?“ sounds rude." },
+      { type: "choose", prompt: "„Ich verstehe nur Bahnhof.“ means…",
+        options: ["I understand nothing at all", "I only read train signs", "I'm at the train station"],
+        answer: "I understand nothing at all" },
+      { type: "choose", prompt: "The most polite way to ask someone to repeat:",
+        options: ["„Können Sie das wiederholen?“", "„Noch mal?“", "„Was?“"],
+        answer: "„Können Sie das wiederholen?“" },
+      { type: "gap", prompt: "The baker speaks way too fast:",
+        sentence: "Etwas ___, bitte.", options: ["langsamer", "schneller", "mehr"], answer: "langsamer" },
+      { type: "build", prompt: "Build: „I didn't understand it.“",
+        answer: "Ich hab's nicht verstanden.", extra: ["Was", "Bahnhof"],
+        tip: "Asking is not a mistake. Saying „Ja“ to everything is!" }
+    ]
+  },
+  {
+    id: "2026-12-07",
+    date: "2026-12-07",
+    title: "Falsche Freunde",
+    subtitle: "8 false friends that trip up everyone",
+    cover: "assets/covers/2026-12-07.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "What does „Gift“ mean in German?",
+        options: ["poison", "a present", "a gift card"], answer: "poison",
+        tip: "A present is „ein Geschenk“." },
+      { type: "choose", prompt: "Your boss in German is your…",
+        options: ["Chef", "Koch", "Handy"], answer: "Chef" },
+      { type: "choose", prompt: "It's 35 °C outside. What do you say?",
+        options: ["„Mir ist heiß.“", "„Ich bin heiß.“", "„Ich bin warm.“"], answer: "„Mir ist heiß.“" },
+      { type: "gap", prompt: "„I'll get a water.“ – complete:",
+        sentence: "Ich ___ ein Wasser.", options: ["bekomme", "werde", "bin"], answer: "bekomme" },
+      { type: "build", prompt: "Build: „I'm becoming a teacher.“",
+        answer: "Ich werde Lehrer.", extra: ["bekomme", "Mist"],
+        tip: "To become = „werden“, not „bekommen“." }
+    ]
+  },
+
+    {
     id: "2026-12-06",
     date: "2026-12-06",
     title: "„Halb drei“",
