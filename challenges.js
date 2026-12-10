@@ -36,6 +36,52 @@
 
 window.CHALLENGES = [
     {
+    id: "2026-12-11",
+    date: "2026-12-11",
+    title: "„Keine Ahnung!“",
+    subtitle: "8 ways to say I don't know",
+    cover: "assets/covers/2026-12-11.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "The most common way to say „No idea!“:",
+        options: ["„Keine Ahnung!“", "„Kein Ding!“", "„Gute Frage!“"], answer: "„Keine Ahnung!“" },
+      { type: "choose", prompt: "„Weiß der Geier!“ means…",
+        options: ["Who knows!", "The bird is clever.", "I know it!"], answer: "Who knows!" },
+      { type: "choose", prompt: "Your boss asks something you don't know. Best answer:",
+        options: ["„Ich bin mir nicht sicher, ich frage nach.“", "„Null Plan.“", "„Weiß der Geier!“"],
+        answer: "„Ich bin mir nicht sicher, ich frage nach.“",
+        tip: "At work, add a next step: „ich frage nach“ = I'll check." },
+      { type: "gap", prompt: "„Kommst du am Samstag?“ – you're not sure yet:",
+        sentence: "Mal ___.", options: ["sehen", "gehen", "kommen"], answer: "sehen" },
+      { type: "build", prompt: "Build: „It depends.“",
+        answer: "Kommt drauf an.", extra: ["Ahnung", "Null"],
+        tip: "Your answer can be short – just don't end the conversation." }
+    ]
+  },
+  {
+    id: "2026-12-10",
+    date: "2026-12-10",
+    title: "Weihnachtsmarkt 🎄",
+    subtitle: "8 phrases for the Christmas market",
+    cover: "assets/covers/2026-12-10.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "„Pfand“ means…",
+        options: ["a deposit you get back", "a tip for the seller", "a Christmas tax"], answer: "a deposit you get back",
+        tip: "Pfand is not a fee: bring the mug back and get your money." },
+      { type: "choose", prompt: "You want your Glühwein with a shot of rum:",
+        options: ["„Mit Schuss.“", "„Ohne Alkohol.“", "„Prost!“"], answer: "„Mit Schuss.“" },
+      { type: "choose", prompt: "You want to keep the mug as a souvenir:",
+        options: ["„Ich behalte die Tasse.“", "„Ich bring die Tasse zurück.“", "„Was kostet das Pfand?“"],
+        answer: "„Ich behalte die Tasse.“" },
+      { type: "gap", prompt: "Ask if you can pay by card:",
+        sentence: "Kann ich mit Karte ___?", options: ["zahlen", "kaufen", "bringen"], answer: "zahlen",
+        tip: "Many stands still take cash only – ask first." },
+      { type: "build", prompt: "Build: „A mulled wine, please.“",
+        answer: "Einen Glühwein, bitte.", extra: ["Tasse", "Prost!"] }
+    ]
+  },
+    {
     id: "2026-12-09",
     date: "2026-12-09",
     title: "„Gut zu wissen!“",
