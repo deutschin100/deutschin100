@@ -36,6 +36,51 @@
 
 window.CHALLENGES = [
     {
+    id: "2026-12-13",
+    date: "2026-12-13",
+    title: "„Wie war dein Wochenende?“",
+    subtitle: "8 answers better than „gut“",
+    cover: "assets/covers/2026-12-13.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "Your weekend was way too short. You say:",
+        options: ["„Viel zu kurz!“", "„Viel zu lang!“", "„Ganz kurz.“"], answer: "„Viel zu kurz!“" },
+      { type: "choose", prompt: "„Anstrengend.“ means…",
+        options: ["Exhausting.", "Exciting.", "Relaxing."], answer: "Exhausting." },
+      { type: "choose", prompt: "You travelled at the weekend:",
+        options: ["„Ich war unterwegs.“", "„Ich hab nur gechillt.“", "„Ich hab gearbeitet.“"], answer: "„Ich war unterwegs.“" },
+      { type: "gap", prompt: "Don't stop at „gut“ – ask back:",
+        sentence: "Gut! Und ___?", options: ["deins", "dein", "du"], answer: "deins",
+        tip: "„Gut.“ alone ends the chat – add a detail and ask „Und deins?“" },
+      { type: "build", prompt: "Build: „I just chilled.“",
+        answer: "Ich hab nur gechillt.", extra: ["war", "viel"] }
+    ]
+  },
+  {
+    id: "2026-12-12",
+    date: "2026-12-12",
+    title: "„Was machst du beruflich?“",
+    subtitle: "8 ways to say what you do",
+    cover: "assets/covers/2026-12-12.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "„I'm an engineer“ in German:",
+        options: ["„Ich bin Ingenieur.“", "„Ich bin ein Ingenieur.“", "„Ich habe Ingenieur.“"], answer: "„Ich bin Ingenieur.“",
+        tip: "No „ein“ before your job." },
+      { type: "choose", prompt: "You work at Siemens:",
+        options: ["„Ich arbeite bei Siemens.“", "„Ich arbeite als Siemens.“", "„Ich bin Siemens.“"], answer: "„Ich arbeite bei Siemens.“",
+        tip: "bei + company" },
+      { type: "choose", prompt: "„Ich bin in Elternzeit.“ means…",
+        options: ["I'm on parental leave.", "I'm on holiday.", "I'm retired."], answer: "I'm on parental leave." },
+      { type: "gap", prompt: "You're doing an apprenticeship:",
+        sentence: "Ich mache eine ___.", options: ["Ausbildung", "Arbeit", "Jobsuche"], answer: "Ausbildung" },
+      { type: "build", prompt: "Build: „I work as a nurse.“",
+        answer: "Ich arbeite als Pflegerin.", extra: ["ein", "bei"],
+        tip: "Don't stop there – ask back: „Und du? Was machst du?“" }
+    ]
+  },
+
+    {
     id: "2026-12-11",
     date: "2026-12-11",
     title: "„Keine Ahnung!“",
