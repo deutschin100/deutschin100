@@ -36,6 +36,52 @@
 
 window.CHALLENGES = [
     {
+    id: "2026-12-15",
+    date: "2026-12-15",
+    title: "Calling in sick 🤒",
+    subtitle: "8 phrases for your boss",
+    cover: "assets/covers/2026-12-15.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "„I have a cold“ in German:",
+        options: ["„Ich bin erkältet.“", "„Ich habe eine Kälte.“", "„Ich bin kalt.“"], answer: "„Ich bin erkältet.“",
+        tip: "„Kälte“ is cold weather. A cold is „eine Erkältung“." },
+      { type: "choose", prompt: "„Ich melde mich krank.“ means…",
+        options: ["I'm calling in sick.", "I'm getting sick.", "I'm sick of it."], answer: "I'm calling in sick." },
+      { type: "choose", prompt: "Your colleague is sick. You say:",
+        options: ["„Gute Besserung!“", "„Guten Appetit!“", "„Viel Spaß!“"], answer: "„Gute Besserung!“" },
+      { type: "gap", prompt: "You have a fever:",
+        sentence: "Ich habe ___.", options: ["Fieber", "Kälte", "krank"], answer: "Fieber" },
+      { type: "build", prompt: "Build: „I'm staying home today.“",
+        answer: "Ich bleibe heute zu Hause.", extra: ["gehe", "Arzt"],
+        tip: "Tell your boss before work starts. From day 4 you usually need a sick note." }
+    ]
+  },
+  {
+    id: "2026-12-14",
+    date: "2026-12-14",
+    title: "„Hast du Lust?“",
+    subtitle: "8 ways to answer",
+    cover: "assets/covers/2026-12-14.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "„Hast du Lust auf Kino?“ means…",
+        options: ["Do you feel like going to the cinema?", "Do you love the cinema?", "Are you lost at the cinema?"],
+        answer: "Do you feel like going to the cinema?",
+        tip: "„Lust“ just means: feel like it. Nothing more!" },
+      { type: "choose", prompt: "You'd love to go. You say:",
+        options: ["„Gerne!“", "„Mal schauen.“", "„Leider keine Zeit.“"], answer: "„Gerne!“" },
+      { type: "choose", prompt: "„Mal schauen.“ is…",
+        options: ["a polite maybe", "a clear yes", "a clear no"], answer: "a polite maybe" },
+      { type: "gap", prompt: "You feel like pizza:",
+        sentence: "Ich habe Lust ___ Pizza.", options: ["auf", "für", "mit"], answer: "auf",
+        tip: "Lust auf + a thing: „Ich habe Lust auf Pizza.“" },
+      { type: "build", prompt: "Build: „Not today, sorry.“",
+        answer: "Heute nicht, sorry.", extra: ["Klar!", "Lust"] }
+    ]
+  },
+
+    {
     id: "2026-12-13",
     date: "2026-12-13",
     title: "„Wie war dein Wochenende?“",
