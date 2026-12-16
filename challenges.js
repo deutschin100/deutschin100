@@ -36,6 +36,30 @@
 
 window.CHALLENGES = [
     {
+    id: "2026-12-16",
+    date: "2026-12-16",
+    title: "„Guten Rutsch!“",
+    subtitle: "What Germans really say at Christmas",
+    cover: "assets/covers/2026-12-16.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "„Guten Rutsch!“ means…",
+        options: ["Have a good start into the new year!", "Have a good slide in the snow!", "Merry Christmas!"],
+        answer: "Have a good start into the new year!",
+        tip: "„Rutsch“ = slide – but „Guten Rutsch!“ = have a good start into the new year." },
+      { type: "choose", prompt: "It's 2 January. You meet your neighbour. You say:",
+        options: ["„Frohes Neues!“", "„Guten Rutsch!“", "„Frohes Fest!“"], answer: "„Frohes Neues!“",
+        tip: "„Guten Rutsch“ only before New Year. After midnight: „Frohes Neues!“ – until mid-January." },
+      { type: "choose", prompt: "A colleague says „Schöne Feiertage!“. The perfect reply:",
+        options: ["„Danke, gleichfalls!“", "„Bitte schön!“", "„Gute Besserung!“"], answer: "„Danke, gleichfalls!“" },
+      { type: "gap", prompt: "Midnight on New Year's Eve 🥂",
+        sentence: "„___ Neujahr!“", options: ["Prost", "Frohes", "Guten"], answer: "Prost" },
+      { type: "build", prompt: "Build your wish before the holidays: „Happy holidays and a happy New Year!“",
+        answer: "Schöne Feiertage und guten Rutsch!", extra: ["gleichfalls", "Fest"] }
+    ]
+  },
+
+    {
     id: "2026-12-15",
     date: "2026-12-15",
     title: "Calling in sick 🤒",
