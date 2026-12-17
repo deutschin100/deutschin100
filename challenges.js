@@ -36,6 +36,33 @@
 
 window.CHALLENGES = [
     {
+    id: "2026-12-17",
+    date: "2026-12-17",
+    title: "Calling an Amt 📞",
+    subtitle: "8 phrases to book, change or cancel",
+    cover: "assets/covers/2026-12-17.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "You want to make an appointment. You say:",
+        options: ["„Ich möchte einen Termin vereinbaren.“", "„Ich möchte einen Termin verkaufen.“", "„Ich möchte einen Termin verlieren.“"],
+        answer: "„Ich möchte einen Termin vereinbaren.“" },
+      { type: "choose", prompt: "„Einen Moment, ich verbinde Sie.“ means…",
+        options: ["One moment, I'll put you through.", "One moment, I'll call you back.", "One moment, I'll hang up."],
+        answer: "One moment, I'll put you through.",
+        tip: "…and then you're usually back in the hold music 🎶😅" },
+      { type: "choose", prompt: "You can't come to your appointment. You say:",
+        options: ["„Ich muss meinen Termin leider absagen.“", "„Ich möchte einen Termin vereinbaren.“", "„Worum geht es?“"],
+        answer: "„Ich muss meinen Termin leider absagen.“",
+        tip: "Keep your letter ready – they often ask for your Aktenzeichen (reference number)." },
+      { type: "gap", prompt: "You want to reschedule:",
+        sentence: "Ich möchte meinen Termin ___.", options: ["verschieben", "verschenken", "verstehen"], answer: "verschieben" },
+      { type: "build", prompt: "Build: „Can you send me that by email?“",
+        answer: "Können Sie mir das per E-Mail schicken?", extra: ["gehen", "Termin"],
+        tip: "On the phone, say goodbye with „Auf Wiederhören!“ – not „Auf Wiedersehen“." }
+    ]
+  },
+
+    {
     id: "2026-12-16",
     date: "2026-12-16",
     title: "„Guten Rutsch!“",
