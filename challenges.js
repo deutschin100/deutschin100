@@ -36,6 +36,31 @@
 
 window.CHALLENGES = [
     {
+    id: "2026-12-18",
+    date: "2026-12-18",
+    title: "Beim Friseur ✂️",
+    subtitle: "8 salon phrases – cut, colour, style",
+    cover: "assets/covers/2026-12-18.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "The stylist says „Drei Millimeter?“ with the clippers. What does it mean?",
+        options: ["3 mm of hair stays on your head", "3 mm of hair comes off", "3 minutes of cutting"],
+        answer: "3 mm of hair stays on your head",
+        tip: "With the clippers, the number is what STAYS on your head – not what comes off! 😱" },
+      { type: "choose", prompt: "„Ich hätte gern einen Pony.“ means…",
+        options: ["I'd like bangs.", "I'd like a small horse.", "I'd like a ponytail."], answer: "I'd like bangs.",
+        tip: "Pony = bangs (fringe). Not the horse 🐴" },
+      { type: "choose", prompt: "You want highlights. You say:",
+        options: ["„Ich möchte Strähnchen.“", "„Ich möchte Stufen.“", "„Ich möchte eine Haarkur.“"], answer: "„Ich möchte Strähnchen.“" },
+      { type: "gap", prompt: "Just a trim, please:",
+        sentence: "Nur die ___, bitte.", options: ["Spitzen", "Seiten", "Stufen"], answer: "Spitzen" },
+      { type: "build", prompt: "Build: „Longer on top, short on the sides.“",
+        answer: "Oben länger, an den Seiten kurz.", extra: ["Pony", "Haarkur"],
+        tip: "Happy with your new look? Round up and say „Stimmt so!“" }
+    ]
+  },
+
+    {
     id: "2026-12-17",
     date: "2026-12-17",
     title: "Calling an Amt 📞",
