@@ -36,6 +36,29 @@
 
 window.CHALLENGES = [
     {
+    id: "2026-12-19",
+    date: "2026-12-19",
+    title: "Nebenjob: Café & Restaurant ☕",
+    subtitle: "7 phrases you'll say all day",
+    cover: "assets/covers/2026-12-19.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "A guest walks up to the counter. You say:",
+        options: ["„Was darf's sein?“", "„Was ist los?“", "„Wie bitte?“"], answer: "„Was darf's sein?“" },
+      { type: "choose", prompt: "„Zum Hieressen oder zum Mitnehmen?“ means…",
+        options: ["For here or to go?", "Hot or cold?", "Cash or card?"], answer: "For here or to go?" },
+      { type: "choose", prompt: "The guests want to pay. You ask:",
+        options: ["„Zusammen oder getrennt?“", "„Haben Sie reserviert?“", "„Kommt sofort!“"], answer: "„Zusammen oder getrennt?“",
+        tip: "Very German: friends often pay separately – „getrennt“." },
+      { type: "gap", prompt: "Are you ready to order?",
+        sentence: "Haben Sie schon ___?", options: ["gewählt", "gegessen", "gewaschen"], answer: "gewählt",
+        tip: "Customers get „Sie“, colleagues get „du“." },
+      { type: "build", prompt: "Build: „What would you like to drink?“",
+        answer: "Was möchten Sie trinken?", extra: ["Kasse", "Tisch"] }
+    ]
+  },
+
+    {
     id: "2026-12-18",
     date: "2026-12-18",
     title: "Beim Friseur ✂️",
