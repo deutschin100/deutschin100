@@ -36,6 +36,29 @@
 
 window.CHALLENGES = [
     {
+    id: "2026-12-20",
+    date: "2026-12-20",
+    title: "Nebenjob: Lieferung & Lager 📦",
+    subtitle: "7 phrases for delivery & warehouse",
+    cover: "assets/covers/2026-12-20.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "You're at the door with food. You say:",
+        options: ["„Lieferung für Müller?“", "„Äh… Essen?“", "„Was darf's sein?“"], answer: "„Lieferung für Müller?“" },
+      { type: "choose", prompt: "„Welcher Stock?“ means…",
+        options: ["Which floor?", "Which street?", "Which stick?"], answer: "Which floor?" },
+      { type: "choose", prompt: "In the warehouse you hold a box and don't know where to put it. You ask:",
+        options: ["„Wo kommt das hin?“", "„Woher kommst du?“", "„Wie spät ist es?“"], answer: "„Wo kommt das hin?“",
+        tip: "Not sure? „Einen Moment, ich frage kurz meine Kollegin.“" },
+      { type: "gap", prompt: "The customer needs to sign:",
+        sentence: "Können Sie hier ___?", options: ["unterschreiben", "unterhalten", "übernachten"], answer: "unterschreiben" },
+      { type: "build", prompt: "Nobody opens the door. Build: „Can you take this for your neighbour?“",
+        answer: "Können Sie das für Ihren Nachbarn annehmen?", extra: ["Tour", "Stock"],
+        tip: "Very common in Germany – neighbours take in each other's parcels." }
+    ]
+  },
+
+    {
     id: "2026-12-19",
     date: "2026-12-19",
     title: "Nebenjob: Café & Restaurant ☕",
