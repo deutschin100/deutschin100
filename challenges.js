@@ -36,6 +36,29 @@
 
 window.CHALLENGES = [
     {
+    id: "2026-12-21",
+    date: "2026-12-21",
+    title: "„Doch!“ – the word English doesn't have",
+    subtitle: "Answer negative questions like a German",
+    cover: "assets/covers/2026-12-21.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "„Hast du keinen Hunger?“ – You ARE hungry. You say:",
+        options: ["Doch!", "Ja!", "Nein!"], answer: "Doch!",
+        tip: "A question with „nicht“ or „kein“ + you mean yes → „Doch!“" },
+      { type: "choose", prompt: "„Hast du Hunger?“ (normal question) – You are hungry. You say:",
+        options: ["Ja!", "Doch!", "Nein!"], answer: "Ja!",
+        tip: "Normal question → ja. Negative question → doch." },
+      { type: "choose", prompt: "„Doch!“ means…",
+        options: ["Yes, actually!", "No, never!", "Maybe later."], answer: "Yes, actually!" },
+      { type: "gap", prompt: "„Kommst du nicht mit?“ – You want to come:",
+        sentence: "___, ich komme mit!", options: ["Doch", "Ja", "Nein"], answer: "Doch" },
+      { type: "build", prompt: "„Hast du keine Zeit?“ Build: „Yes, I do have time.“",
+        answer: "Doch, ich habe Zeit.", extra: ["bin", "ist"] }
+    ]
+  },
+
+    {
     id: "2026-12-20",
     date: "2026-12-20",
     title: "Nebenjob: Lieferung & Lager 📦",
