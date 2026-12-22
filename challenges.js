@@ -36,6 +36,49 @@
 
 window.CHALLENGES = [
     {
+    id: "2026-12-22",
+    date: "2026-12-22",
+    title: "🤔 Was heißt das?! #1: „Ohrwurm“",
+    subtitle: "Ohr + Wurm = a song stuck in your head",
+    cover: "assets/covers/2026-12-22.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "„Ohrwurm“ means…",
+        options: ["a song stuck in your head", "a bug in your ear", "someone who listens to everything"], answer: "a song stuck in your head" },
+      { type: "choose", prompt: "„Ohr“ means…",
+        options: ["ear", "eye", "hair"], answer: "ear" },
+      { type: "choose", prompt: "„Wurm“ means…",
+        options: ["worm", "warm", "word"], answer: "worm",
+        tip: "Ohr + Wurm = Ohrwurm – German loves gluing words together!" },
+      { type: "gap", prompt: "A song won't leave your head:",
+        sentence: "Oh nein, ich habe einen ___!", options: ["Ohrwurm", "Ohr", "Wurm"], answer: "Ohrwurm" },
+      { type: "build", prompt: "Build: „Oh no, I have a song stuck in my head!“",
+        answer: "Oh nein, ich habe einen Ohrwurm!", extra: ["eine", "bin"] }
+    ]
+  },
+  {
+    id: "2026-12-23",
+    date: "2026-12-23",
+    title: "🍅 Wörtlich #1: „Ich verstehe nur Bahnhof“",
+    subtitle: "I only understand… train station?!",
+    cover: "assets/covers/2026-12-23.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "„Ich verstehe nur Bahnhof“ really means…",
+        options: ["I don't understand a thing", "I only like trains", "I'm at the train station"], answer: "I don't understand a thing" },
+      { type: "choose", prompt: "Literally, „Bahnhof“ means…",
+        options: ["train station", "bus stop", "airport"], answer: "train station" },
+      { type: "choose", prompt: "Someone explains grammar way too fast. You say:",
+        options: ["„Ich verstehe nur Bahnhof.“", "„Ich verstehe alles.“", "„Ich bin am Bahnhof.“"], answer: "„Ich verstehe nur Bahnhof.“",
+        tip: "It's like „It's all Greek to me“ in English." },
+      { type: "gap", prompt: "Complete Ben's line:",
+        sentence: "Grammatik? Ich verstehe nur ___!", options: ["Bahnhof", "Zug", "Flughafen"], answer: "Bahnhof" },
+      { type: "build", prompt: "Build: „I don't understand a thing.“ (the German way!)",
+        answer: "Ich verstehe nur Bahnhof.", extra: ["bin", "ist"] }
+    ]
+  },
+
+    {
     id: "2026-12-21",
     date: "2026-12-21",
     title: "„Doch!“ – the word English doesn't have",
