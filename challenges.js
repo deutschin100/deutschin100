@@ -36,6 +36,28 @@
 
 window.CHALLENGES = [
     {
+    id: "2026-12-24",
+    date: "2026-12-24",
+    title: "🎄 Christmas dinner: the perfect guest",
+    subtitle: "8 phrases for a German Christmas dinner",
+    cover: "assets/covers/2026-12-24.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "You arrive at the door. You say:",
+        options: ["„Danke für die Einladung!“", "„Danke für das Essen!“", "„Guten Appetit!“"], answer: "„Danke für die Einladung!“" },
+      { type: "choose", prompt: "„Kann ich irgendwie helfen?“ means…",
+        options: ["Can I help with anything?", "Can I have some more?", "Can I go home?"], answer: "Can I help with anything?" },
+      { type: "choose", prompt: "You can't eat any more. You say:",
+        options: ["„Nein danke, ich bin satt.“", "„Nein danke, ich bin voll.“", "„Nein danke, ich bin fertig.“"], answer: "„Nein danke, ich bin satt.“",
+        tip: "„Ich bin voll“ means you're drunk! 🍷" },
+      { type: "gap", prompt: "The food smells great:",
+        sentence: "Das riecht ja ___!", options: ["lecker", "laut", "leer"], answer: "lecker" },
+      { type: "build", prompt: "Build: „Thanks for the lovely evening!“",
+        answer: "Vielen Dank für den schönen Abend!", extra: ["die", "bin"] }
+    ]
+  },
+
+    {
     id: "2026-12-22",
     date: "2026-12-22",
     title: "🤔 Was heißt das?! #1: „Ohrwurm“",
