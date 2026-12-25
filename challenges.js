@@ -36,6 +36,29 @@
 
 window.CHALLENGES = [
     {
+    id: "2026-12-25",
+    date: "2026-12-25",
+    title: "🎄 Bescherung & Weihnachtsspeck",
+    subtitle: "Was heißt das?! #2 + Wörtlich #2",
+    cover: "assets/covers/2026-12-25.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "At Christmas, „Bescherung“ is…",
+        options: ["the moment you open your presents", "a Christmas church song", "a Christmas cookie"], answer: "the moment you open your presents",
+        tip: "In Germany, the Bescherung is on Christmas Eve – the 24th!" },
+      { type: "choose", prompt: "Literally, „Weihnachtsspeck“ means…",
+        options: ["Christmas bacon", "Christmas tree", "Christmas cookie"], answer: "Christmas bacon",
+        tip: "It really means the extra kilos after the holidays 😅" },
+      { type: "choose", prompt: "Ben drops all the presents: „Das ist ja eine schöne Bescherung!“ He means…",
+        options: ["What a mess!", "What nice presents!", "Merry Christmas!"], answer: "What a mess!" },
+      { type: "gap", prompt: "Ben's New Year plan:",
+        sentence: "Ab Januar mache ich ___. Gegen den Weihnachtsspeck!", options: ["Sport", "Speck", "Bescherung"], answer: "Sport" },
+      { type: "build", prompt: "Build: „Oh no… I have Christmas bacon.“",
+        answer: "Oh nein, ich habe Weihnachtsspeck.", extra: ["bin", "eine"] }
+    ]
+  },
+
+    {
     id: "2026-12-24",
     date: "2026-12-24",
     title: "🎄 Christmas dinner: the perfect guest",
