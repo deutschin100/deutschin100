@@ -36,6 +36,28 @@
 
 window.CHALLENGES = [
     {
+    id: "2026-12-26",
+    date: "2026-12-26",
+    title: "🎁 Was hast du bekommen? einen · eine · ein",
+    subtitle: "Talk about your Christmas presents",
+    cover: "assets/covers/2026-12-26.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "You got a voucher (der Gutschein). You say:",
+        options: ["„Ich habe einen Gutschein bekommen.“", "„Ich habe ein Gutschein bekommen.“", "„Ich habe eine Gutschein bekommen.“"], answer: "„Ich habe einen Gutschein bekommen.“" },
+      { type: "choose", prompt: "You got a mug (die Tasse). You say: „Ich habe … bekommen.“",
+        options: ["eine Tasse", "einen Tasse", "ein Tasse"], answer: "eine Tasse" },
+      { type: "choose", prompt: "After „Ich habe … bekommen“, which word changes?",
+        options: ["der: ein → einen", "die: eine → einen", "das: ein → einen"], answer: "der: ein → einen",
+        tip: "Only der changes. Die and das stay the same." },
+      { type: "gap", prompt: "You got a book (das Buch):",
+        sentence: "Ich habe ___ Buch bekommen.", options: ["ein", "einen", "eine"], answer: "ein" },
+      { type: "build", prompt: "Build: „I got a sweater.“ (der Pullover)",
+        answer: "Ich habe einen Pullover bekommen.", extra: ["ein", "eine"] }
+    ]
+  },
+
+    {
     id: "2026-12-25",
     date: "2026-12-25",
     title: "🎄 Bescherung & Weihnachtsspeck",
