@@ -36,6 +36,29 @@
 
 window.CHALLENGES = [
     {
+    id: "2026-12-27",
+    date: "2026-12-27",
+    title: "🛑 Stop saying only „sehr“!",
+    subtitle: "8 words that make you sound natural",
+    cover: "assets/covers/2026-12-27.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "„Das ist ziemlich teuer.“ means…",
+        options: ["That's quite expensive.", "That's super cheap.", "That's totally free."], answer: "That's quite expensive.",
+        tip: "ziemlich = quite – a bit less than sehr." },
+      { type: "choose", prompt: "You're super tired. A natural way to say it:",
+        options: ["„Ich bin total müde.“", "„Ich bin müde total.“", "„Total ich bin müde.“"], answer: "„Ich bin total müde.“",
+        tip: "The word goes right before the adjective: total müde." },
+      { type: "choose", prompt: "„Das ist echt lecker!“ means…",
+        options: ["That's really tasty!", "That's not tasty.", "That's a bit tasty."], answer: "That's really tasty!" },
+      { type: "gap", prompt: "The film was super exciting:",
+        sentence: "Der Film war ___ spannend.", options: ["super", "nervös", "teuer"], answer: "super" },
+      { type: "build", prompt: "Build: „I'm incredibly nervous.“",
+        answer: "Ich bin wahnsinnig nervös.", extra: ["habe", "ist"] }
+    ]
+  },
+
+    {
     id: "2026-12-26",
     date: "2026-12-26",
     title: "🎁 Was hast du bekommen? einen · eine · ein",
