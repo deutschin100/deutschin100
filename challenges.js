@@ -36,6 +36,28 @@
 
 window.CHALLENGES = [
     {
+    id: "2026-12-28",
+    date: "2026-12-28",
+    title: "☕ Stop saying „Ich will“",
+    subtitle: "It can sound blunt – 8 polite ways to order",
+    cover: "assets/covers/2026-12-28.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "The most polite way to order in a café:",
+        options: ["„Ich hätte gern einen Kaffee.“", "„Ich will einen Kaffee.“", "„Kaffee. Jetzt.“"], answer: "„Ich hätte gern einen Kaffee.“" },
+      { type: "choose", prompt: "„Ich will“ means…",
+        options: ["I want (can sound blunt)", "I would like (polite)", "I had (past)"], answer: "I want (can sound blunt)",
+        tip: "Ich hätte gern / Ich möchte = I'd like – polite!" },
+      { type: "choose", prompt: "„Könnte ich noch einen Kaffee bekommen?“ means…",
+        options: ["Could I get another coffee?", "Can I pay for the coffee?", "Do you have coffee?"], answer: "Could I get another coffee?" },
+      { type: "gap", prompt: "You want to start ordering:",
+        sentence: "Ich würde gern ___.", options: ["bestellen", "bezahlen", "bekommen"], answer: "bestellen" },
+      { type: "build", prompt: "Build: „I'd like a coffee.“ (the classic!)",
+        answer: "Ich hätte gern einen Kaffee.", extra: ["will", "bin"] }
+    ]
+  },
+
+    {
     id: "2026-12-27",
     date: "2026-12-27",
     title: "🛑 Stop saying only „sehr“!",
