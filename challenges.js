@@ -36,6 +36,74 @@
 
 window.CHALLENGES = [
     {
+    id: "2026-12-31",
+    date: "2026-12-31",
+    title: "📱 „Frohes Neues!“ – and you freeze?",
+    subtitle: "8 easy replies",
+    cover: "assets/covers/2026-12-31.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "Your friend texts „Frohes Neues!“. You reply:",
+        options: ["„Danke, dir auch!“", "„Danke, Ihnen auch!“", "„Guten Rutsch!“"], answer: "„Danke, dir auch!“",
+        tip: "dir = friend · Ihnen = formal" },
+      { type: "choose", prompt: "Your landlord says „Frohes neues Jahr!“. You reply:",
+        options: ["„Danke, Ihnen auch!“", "„Danke, dir auch!“", "„Prost!“"], answer: "„Danke, Ihnen auch!“" },
+      { type: "choose", prompt: "„Gleichfalls!“ means…",
+        options: ["Same to you!", "Cheers!", "Good night!"], answer: "Same to you!" },
+      { type: "gap", prompt: "Wish someone health for the new year:",
+        sentence: "Ein ___ neues Jahr!", options: ["gesundes", "gesund", "gesunde"], answer: "gesundes" },
+      { type: "build", prompt: "Build the formal reply: „Thanks, you too!“ (to your boss)",
+        answer: "Danke, Ihnen auch!", extra: ["dir", "Sie"] }
+    ]
+  },
+
+    {
+    id: "2026-12-30",
+    date: "2026-12-30",
+    title: "🎆 Don't just say „Happy New Year“",
+    subtitle: "8 phrases for Silvester",
+    cover: "assets/covers/2026-12-30.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "It's 30 December. What do you wish your colleague?",
+        options: ["„Guten Rutsch!“", "„Frohe Weihnachten!“", "„Gute Besserung!“"], answer: "„Guten Rutsch!“",
+        tip: "Guten Rutsch! = before midnight. After midnight: Frohes neues Jahr!" },
+      { type: "choose", prompt: "„Was machst du an Silvester?“ means…",
+        options: ["What are you doing on New Year's Eve?", "Where were you at Christmas?", "Do you have fireworks?"], answer: "What are you doing on New Year's Eve?" },
+      { type: "choose", prompt: "Glasses up at midnight! You say:",
+        options: ["„Prost! Auf das neue Jahr!“", "„Guten Appetit!“", "„Komm gut nach Hause!“"], answer: "„Prost! Auf das neue Jahr!“" },
+      { type: "gap", prompt: "Your plans for New Year's Day:",
+        sentence: "___ 1. Januar schlafe ich lange.", options: ["Am", "Um", "An"], answer: "Am",
+        tip: "an Silvester · um Mitternacht · am 1. Januar" },
+      { type: "build", prompt: "Build: „At midnight, we toast.“",
+        answer: "Um Mitternacht stoßen wir an.", extra: ["Am", "Im"] }
+    ]
+  },
+
+    {
+    id: "2026-12-29",
+    date: "2026-12-29",
+    title: "💊 Sick in Germany?",
+    subtitle: "8 sentences for the pharmacy",
+    cover: "assets/covers/2026-12-29.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "Your head hurts. You say:",
+        options: ["„Ich habe Kopfschmerzen.“", "„Ich habe Halsschmerzen.“", "„Ich habe Fieber.“"], answer: "„Ich habe Kopfschmerzen.“" },
+      { type: "choose", prompt: "„Haben Sie ein Schmerzmittel?“ means…",
+        options: ["Do you have a painkiller?", "Do you have a prescription?", "Are you in pain?"], answer: "Do you have a painkiller?" },
+      { type: "choose", prompt: "You want to know when to take the medicine:",
+        options: ["„Vor oder nach dem Essen?“", "„Ich habe ein Rezept.“", "„Ich habe Fieber.“"], answer: "„Vor oder nach dem Essen?“",
+        tip: "vor = before · nach = after – dem Essen = the meal" },
+      { type: "gap", prompt: "Tell them about your allergy:",
+        sentence: "Ich bin allergisch ___ Penicillin.", options: ["gegen", "für", "mit"], answer: "gegen",
+        tip: "allergisch gegen … = allergic to …" },
+      { type: "build", prompt: "Build: „How often should I take it?“",
+        answer: "Wie oft soll ich das nehmen?", extra: ["bin", "Essen"] }
+    ]
+  },
+
+    {
     id: "2026-12-28",
     date: "2026-12-28",
     title: "☕ Stop saying „Ich will“",
