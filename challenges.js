@@ -38,6 +38,7 @@ window.CHALLENGES = [
     {
     id: "2026-12-31",
     date: "2026-12-31",
+    time: "12:30",
     title: "📱 „Frohes Neues!“ – and you freeze?",
     subtitle: "8 easy replies",
     cover: "assets/covers/2026-12-31.jpg",
