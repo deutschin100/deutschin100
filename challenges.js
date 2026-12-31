@@ -35,6 +35,74 @@
 */
 
 window.CHALLENGES = [
+    // ===== 1–3 Jan 2027 (paste directly under: window.CHALLENGES = [ ) =====
+  {
+    id: "2027-01-03",
+    date: "2027-01-03",
+    title: "🍅 Wörtlich #3 – Daumen drücken",
+    subtitle: "Germans press their thumbs",
+    cover: "assets/covers/2027-01-03.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "„Daumen drücken“ literally means…",
+        options: ["to press thumbs", "to cross fingers", "to give a thumbs-up"], answer: "to press thumbs" },
+      { type: "choose", prompt: "…and what does it really mean?",
+        options: ["fingers crossed / good luck", "well done", "to hitchhike"], answer: "fingers crossed / good luck" },
+      { type: "choose", prompt: "Your friend has a job interview tomorrow. You say:",
+        options: ["„Ich drücke dir die Daumen!“", "„Ich drücke dir die Finger!“", "„Ich kreuze die Daumen!“"], answer: "„Ich drücke dir die Daumen!“",
+        tip: "Germans make a fist with the thumb inside – and „drücken“ (press) it." },
+      { type: "gap", prompt: "Complete the sentence:",
+        sentence: "Ich drücke ___ die Daumen!", options: ["dir", "du", "dich"], answer: "dir",
+        tip: "dir = for you · formal: Ich drücke Ihnen die Daumen!" },
+      { type: "build", prompt: "Build: „Tomorrow I have an exam.“",
+        answer: "Morgen habe ich eine Prüfung.", extra: ["hast", "einen"] }
+    ]
+  },
+  {
+    id: "2027-01-02",
+    date: "2027-01-02",
+    title: "🤔 Was heißt das?! #3 – Schildkröte",
+    subtitle: "Schild + Kröte = ?",
+    cover: "assets/covers/2027-01-02.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "„Kröte“ means…",
+        options: ["toad", "turtle", "knight"], answer: "toad" },
+      { type: "choose", prompt: "„Schild“ means…",
+        options: ["shield", "shell", "frog"], answer: "shield",
+        tip: "Schild can also mean sign – like a road sign (Straßenschild)." },
+      { type: "choose", prompt: "So what is a „Schildkröte“?",
+        options: ["a turtle", "a knight's pet frog", "a road sign"], answer: "a turtle" },
+      { type: "gap", prompt: "Complete the sentence:",
+        sentence: "Ich bin langsam wie ___ Schildkröte.", options: ["eine", "ein", "einen"], answer: "eine",
+        tip: "die Schildkröte → eine Schildkröte" },
+      { type: "build", prompt: "Build: „I'm slow as a turtle.“",
+        answer: "Ich bin langsam wie eine Schildkröte.", extra: ["ein", "sind"] }
+    ]
+  },
+  {
+    id: "2027-01-01",
+    date: "2027-01-01",
+    title: "🎯 „Vorsätze“ for 2027",
+    subtitle: "8 resolutions you can say in German",
+    cover: "assets/covers/2027-01-01.jpg",
+    reel: "https://www.instagram.com/deutschin100/",
+    questions: [
+      { type: "choose", prompt: "„Ich nehme mir vor, früher aufzustehen.“ means…",
+        options: ["I'm planning to get up earlier.", "I'm taking time to sleep longer.", "I got up earlier today."], answer: "I'm planning to get up earlier." },
+      { type: "choose", prompt: "Which one means „I'd like to save more money“?",
+        options: ["„Ich möchte mehr Geld sparen.“", "„Ich möchte mehr Geld ausgeben.“", "„Ich habe mehr Geld gespart.“"], answer: "„Ich möchte mehr Geld sparen.“" },
+      { type: "choose", prompt: "Is „Ich will …“ okay for your New Year's resolutions?",
+        options: ["Yes – for plans it's totally normal", "No – it always sounds blunt", "Only in writing"], answer: "Yes – for plans it's totally normal",
+        tip: "„Ich will“ can sound blunt when you order in a café – for plans and resolutions it's normal." },
+      { type: "gap", prompt: "Your coffee resolution:",
+        sentence: "Ich will weniger Kaffee ___.", options: ["trinken", "trinke", "getrunken"], answer: "trinken",
+        tip: "With will / möchte, the second verb goes to the end – unchanged: Ich will … trinken." },
+      { type: "build", prompt: "Build: „From now on, I learn German every day.“",
+        answer: "Ab jetzt lerne ich jeden Tag Deutsch.", extra: ["lernen", "Woche"] }
+    ]
+  },
+
     {
     id: "2026-12-31",
     date: "2026-12-31",
